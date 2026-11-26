@@ -1,0 +1,18 @@
+{
+    "name": "anupamyadav/todo-list",
+    "description": "This is a todo-list so that a user can add task and see their performance.",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Anupam Yadav"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}

@@ -1,0 +1,18 @@
+Options -Indexes
+
+RewriteEngine On
+
+# Block direct access to internal application directories
+RewriteRule ^(src|routes|vendor|config|tests)(/|$) - [F,L,NC]
+
+# Block access to sensitive project files
+RewriteRule ^(composer\.(json|lock)|\.env|\.git)(/|$) - [F,L,NC]
+
+# Allow public directory files to load directly
+RewriteRule ^public/ - [L]
+
+# Route the homepage
+RewriteRule ^$ public/index.php [L]
+
+# Route all other requests through the front controller
+RewriteRule ^ public/index.php [QSA,L]
